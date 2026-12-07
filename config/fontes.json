@@ -1,0 +1,24 @@
+{
+  "minimo_registros": 10000,
+  "fontes": [
+    {
+      "nome": "siga",
+      "descricao": "Empreendimentos de geração centralizada (SIGA)",
+      "url": "https://dadosabertos.aneel.gov.br/dataset/6d90b77c-c5f5-4d81-bdec-7bc619494bb9/resource/11ec447d-698d-4ab8-977f-b424d5deee6a/download/siga-empreendimentos-geracao.csv",
+      "arquivo": "siga-empreendimentos-geracao.csv",
+      "formato": "csv",
+      "pagina": "https://dadosabertos.aneel.gov.br/dataset/siga-sistema-de-informacoes-de-geracao-da-aneel",
+      "licenca": "Open Data Commons Open Database License (ODbL)"
+    },
+    {
+      "nome": "mmgd",
+      "descricao": "Empreendimentos de mini e micro geração distribuída (MMGD)",
+      "url": "https://dadosabertos.aneel.gov.br/dataset/5e0fafd2-21b9-4d5b-b622-40438d40aba2/resource/b1bd71e7-d0ad-4214-9053-cbd58e9564a7/download/empreendimento-geracao-distribuida.zip",
+      "arquivo": "empreendimento-geracao-distribuida.zip",
+      "formato": "zip",
+      "pagina": "https://dadosabertos.aneel.gov.br/dataset/relacao-de-empreendimentos-de-geracao-distribuida",
+      "licenca": "Open Data Commons Open Database License (ODbL)"
+    }
+  ]
+}
+
