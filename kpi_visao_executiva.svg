@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+<title id="title">Visão executiva da energia brasileira</title>
+<desc id="desc">Painel com participação renovável, usinas, geração distribuída, unidades beneficiadas e capacidades em megawatts.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071426"/><stop offset="1" stop-color="#0b2035"/></linearGradient></defs>
+<style>
+text { font-family: Inter, Segoe UI, Arial, sans-serif; fill: #eef7ff; }
+.eyebrow { font-size: 15px; font-weight: 700; letter-spacing: 3px; fill: #5ac8fa; }
+.title { font-size: 38px; font-weight: 750; }
+.subtitle { font-size: 17px; fill: #a9bfd3; }
+.card-title { font-size: 12px; font-weight: 700; letter-spacing: 1px; fill: #8fb1cc; }
+.card-value { font-size: 42px; font-weight: 750; }
+.card-note { font-size: 14px; fill: #a9bfd3; }
+.section { font-size: 17px; font-weight: 700; fill: #5ac8fa; }
+.bar-label { font-size: 16px; font-weight: 600; }
+.bar-value { font-size: 18px; font-weight: 700; }
+.footer { font-size: 13px; fill: #7896ad; }
+</style>
+<rect width="1280" height="720" fill="url(#bg)"/>
+<circle cx="1180" cy="70" r="120" fill="#123756" opacity=".55"/>
+<text x="55" y="48" class="eyebrow">INTELIGÊNCIA ENERGÉTICA BRASILEIRA</text>
+<text x="55" y="92" class="title">Visão executiva do setor elétrico</text>
+<text x="55" y="119" class="subtitle">Snapshots oficiais SIGA e MMGD • capacidade não equivale à energia gerada</text>
+<rect x="55" y="132" width="270" height="156" rx="18" fill="#10243b" stroke="#294966"/><text x="77" y="166" class="card-title">MATRIZ RENOVÁVEL</text><text x="77" y="224" class="card-value">84,85%</text><text x="77" y="258" class="card-note">da capacidade em operação</text><rect x="355" y="132" width="270" height="156" rx="18" fill="#10243b" stroke="#294966"/><text x="377" y="166" class="card-title">USINAS EM OPERAÇÃO</text><text x="377" y="224" class="card-value">22.853</text><text x="377" y="258" class="card-note">empreendimentos SIGA</text><rect x="655" y="132" width="270" height="156" rx="18" fill="#10243b" stroke="#294966"/><text x="677" y="166" class="card-title">GERAÇÃO DISTRIBUÍDA</text><text x="677" y="224" class="card-value">4,85 mi</text><text x="677" y="258" class="card-note">empreendimentos MMGD</text><rect x="955" y="132" width="270" height="156" rx="18" fill="#10243b" stroke="#294966"/><text x="977" y="166" class="card-title">UNIDADES BENEFICIADAS</text><text x="977" y="224" class="card-value">10,08 mi</text><text x="977" y="258" class="card-note">unidades consumidoras</text>
+<text x="70" y="344" class="section">CAPACIDADE COMPARADA</text>
+<text x="70" y="390" class="bar-label">Capacidade centralizada em operação</text><text x="1170" y="390" text-anchor="end" class="bar-value">221.328,2 MW</text><rect x="70" y="408" width="700" height="22" rx="11" fill="#1b304a"/><rect x="70" y="408" width="700.0" height="22" rx="11" fill="#33d17a"/><text x="70" y="472" class="bar-label">Capacidade em expansão</text><text x="1170" y="472" text-anchor="end" class="bar-value">90.566,3 MW</text><rect x="70" y="490" width="700" height="22" rx="11" fill="#1b304a"/><rect x="70" y="490" width="286.4" height="22" rx="11" fill="#ffb84d"/><text x="70" y="554" class="bar-label">Geração distribuída</text><text x="1170" y="554" text-anchor="end" class="bar-value">56.070,3 MW</text><rect x="70" y="572" width="700" height="22" rx="11" fill="#1b304a"/><rect x="70" y="572" width="177.3" height="22" rx="11" fill="#5ac8fa"/>
+<line x1="55" y1="673" x2="1225" y2="673" stroke="#294966"/>
+<text x="55" y="701" class="footer">Fonte: ANEEL • SIGA e MMGD</text>
+<text x="1225" y="701" text-anchor="end" class="footer">Valores em MW • processamento reproduzível em Python</text>
+</svg>
